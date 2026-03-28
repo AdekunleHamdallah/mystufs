@@ -1,0 +1,198 @@
+
+
+.navitem a{
+    text-decoration: none;
+    list-style: none;
+    color: grey;
+}
+
+.navitems{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    
+}
+.headercontainer{
+    display: flex;
+    padding: 20px;
+    border-bottom: 1px solid whitesmoke;
+    justify-content: space-between;
+}
+.logowrapper{
+    gap: 5px;
+    align-items: center;
+    
+    display: flex ;
+}
+.signinbutton{
+    text-decoration: none;
+    color: grey;
+    box-sizing: 100px;
+    border-radius: 10px;
+}
+.mainhead{
+    justify-content: 50%;
+    flex-basis: 50%;
+}
+
+.mainheads{
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+    justify-content: space-between;
+}
+.main1{
+    background-color: rgb(192, 190, 190);
+    color: black;
+    width: fit-content;
+    border-radius: 8px;
+    text-size-adjust: 20px;
+    font-size: 18px;
+}
+.button1{
+display: inline-block;
+   text-decoration: none;
+   color: white;
+   padding: 10px 20px;
+   border-radius: 7px;
+   border: 1px solid;
+   background-color: green;
+}
+.button2{
+    display: inline-block;
+   text-decoration: none;
+   color: black;
+   padding: 10px 20px;
+   border-radius: 7px;
+   border: 1px solid;
+   background-color: white;
+   
+}
+.main2{
+    list-style: none;
+}
+.button{
+    display: flex;
+    gap: 20px;
+}
+.imagecontainer{
+    justify-content: 50%
+    
+}
+.imagecontainer1{
+    height: 400px;
+    width: 500px;
+}
+.Fresh{
+    text-align: center;
+    font-weight: 500px;
+    font-size: 18px;
+    
+}
+.Fresh-basket-items{
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.Fresh-basket-items1{
+    background-color: white;
+    padding: 50px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    border-radius: 10px;
+}
+
+.section {
+    background-color: aquamarine;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card-icon{
+    display: inline-block;
+    width: 40px;
+    height: 20px;
+    color: green;
+    justify-content: center;
+    align-items: center;
+}
+.Everything{
+    text-align: center;
+    
+}
+.Everything-Here{
+  padding: 50px 30px;
+}
+.Everything h3{
+font-size: 32px;
+font-weight: 500;
+}
+.Everything p{
+    color: rgb(150, 141, 141);
+}
+.Everything-container{
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+}
+.Everything1{
+    border: 1px solid rgb(231, 225, 225) ;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    border-radius: 8px;
+}
+.Everything1 h4{
+    font-weight: 500;
+    font-size: 20px;
+}
+.Everything1 p{
+color: rgb(150, 141, 141);
+}
+   .Everything1 ul{
+    color: rgb(150, 141, 141);
+    list-style: none;
+   }
+.last-one{
+    background-color: rgb(139, 231, 139);
+    display: flex;
+    justify-content: center;
+    padding: 100px 30px;
+    border-radius: 8px;
+    align-items: center;
+
+}
+    .lasts{
+        text-align: center;
+        background-color: rgb(71, 173, 71);
+        padding: 50px 30px;
+        border-radius: 8px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .lasts a{
+text-decoration: none;
+color: black;
+padding: 10px;
+background-color: white;
+border-radius: 6px;
+width: fit-content;
+justify-content: center;
+align-items: center;
+    }
+    .lasts h3{
+        color: white;
+        font-weight: 800;
+    font-size: 20px; 
+
+      
+    }
+    .lasts p{
+        color: white;
+    }
