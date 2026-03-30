@@ -1,5 +1,13 @@
-
-
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Courier New', Courier, monospace;
+    background-color: white;
+    font-size: 1rem;
+}
 .navitem a{
     text-decoration: none;
     list-style: none;
@@ -26,9 +34,10 @@
 }
 .signinbutton{
     text-decoration: none;
-    color: grey;
-    box-sizing: 100px;
+    color: #808080;
     border-radius: 10px;
+    width: 15px;
+    height: 5px;
 }
 .mainhead{
     justify-content: 50%;
@@ -41,12 +50,14 @@
     gap: 20px;
     justify-content: space-between;
 }
+
+
 .main1{
     background-color: rgb(192, 190, 190);
     color: black;
     width: fit-content;
     border-radius: 8px;
-    text-size-adjust: 20px;
+    text-size-adjust:20px;
     font-size: 18px;
 }
 .button1{
@@ -62,7 +73,7 @@ display: inline-block;
     display: inline-block;
    text-decoration: none;
    color: black;
-   padding: 10px 20px;
+   padding:10px 20px;
    border-radius: 7px;
    border: 1px solid;
    background-color: white;
@@ -75,13 +86,13 @@ display: inline-block;
     display: flex;
     gap: 20px;
 }
+
 .imagecontainer{
     justify-content: 50%
-    
 }
 .imagecontainer1{
-    height: 400px;
-    width: 500px;
+    height: 25rem;
+    width:500px;
 }
 .Fresh{
     text-align: center;
@@ -97,16 +108,17 @@ display: inline-block;
 
 .Fresh-basket-items1{
     background-color: white;
-    padding: 50px 30px;
+    padding:50px 30px;
     display: flex;
     flex-direction: column;
-    gap: 30px;
+    gap: 30px
+    ;
     border-radius: 10px;
 }
 
 .section {
     background-color: aquamarine;
-    padding: 30px 20px;
+    padding: 50px 10px;
     display: flex;
     flex-direction: column;
     gap: 10px;
@@ -129,7 +141,7 @@ display: inline-block;
 }
 .Everything h3{
 font-size: 32px;
-font-weight: 500;
+font-weight: 500px;
 }
 .Everything p{
     color: rgb(150, 141, 141);
@@ -162,19 +174,19 @@ color: rgb(150, 141, 141);
     background-color: rgb(139, 231, 139);
     display: flex;
     justify-content: center;
-    padding: 100px 30px;
+    padding: 10px 30px;
     border-radius: 8px;
     align-items: center;
 
 }
     .lasts{
         text-align: center;
-        background-color: rgb(71, 173, 71);
-        padding: 50px 30px;
+        background-color: rgb(71, 173, 71); 
+        padding: 30px 20px;
         border-radius: 8px;
         display: flex;
         flex-direction: column;
-        gap: 10px;
+        gap:10px;
     }
     .lasts a{
 text-decoration: none;
@@ -188,7 +200,7 @@ align-items: center;
     }
     .lasts h3{
         color: white;
-        font-weight: 800;
+        font-weight: 800px;
     font-size: 20px; 
 
       
@@ -196,3 +208,12 @@ align-items: center;
     .lasts p{
         color: white;
     }
+
+
+
+
+@media(max-width:768px){
+    body{
+        background-color: red;
+    }
+}
